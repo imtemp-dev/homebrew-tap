@@ -5,21 +5,21 @@
 class ClaudeBts < Formula
   desc "Verify before you code — catches spec errors before they become debugging sessions"
   homepage "https://github.com/imtemp-dev/claude-bts"
-  version "0.42.0"
+  version "0.42.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.0/claude-bts_0.42.0_darwin_amd64.tar.gz"
-      sha256 "8097cb47b4b58f36f90306254fc9be70ad896b7f7bea9e68c29f92035329fc1d"
+      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.1/claude-bts_0.42.1_darwin_amd64.tar.gz"
+      sha256 "40c818d6de3974a99f465b9654b5e54cd3e980bca1644c07c3dc8f070fde3289"
 
       define_method(:install) do
         bin.install "bts"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.0/claude-bts_0.42.0_darwin_arm64.tar.gz"
-      sha256 "5b12f9b3c209a338e0ec1c6a0105fb1e676dff7f31d42229195c793af68e6a4a"
+      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.1/claude-bts_0.42.1_darwin_arm64.tar.gz"
+      sha256 "b869dac14944c069e3b271260fe4bc46270dd9c1e8efde0d016a04e2bb3be683"
 
       define_method(:install) do
         bin.install "bts"
@@ -29,15 +29,15 @@ class ClaudeBts < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.0/claude-bts_0.42.0_linux_amd64.tar.gz"
-      sha256 "49b1b2421c51df7ce1e9a5f720fcb1c3b5742821ac8318c2e1cbddd358371cf3"
+      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.1/claude-bts_0.42.1_linux_amd64.tar.gz"
+      sha256 "aabc2d7b0512c099a8186383fb95f222fc2e07257566a01c7a30476dfe49a0cc"
       define_method(:install) do
         bin.install "bts"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.0/claude-bts_0.42.0_linux_arm64.tar.gz"
-      sha256 "d6869f3e39ee4692dbed82def0f39e7654977cd1d69cac91c11adc28c4a9b6c7"
+      url "https://github.com/imtemp-dev/claude-bts/releases/download/v0.42.1/claude-bts_0.42.1_linux_arm64.tar.gz"
+      sha256 "7aad8102ef5623d12efb85c0594d71e54eb61a26327b3fd5fb672ceacdd537bf"
       define_method(:install) do
         bin.install "bts"
       end
